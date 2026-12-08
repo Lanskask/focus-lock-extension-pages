@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focus Lock privacy policy</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="icon.svg" alt="" />Focus Lock</a>
+      <nav><a href="./#support">Support</a><a href="privacy.html">Privacy</a></nav>
+    </header>
+    <main>
+      <h1>Privacy policy</h1>
+      <p class="lead">Last updated 7 December 2026.</p>
+      <p><strong>Focus Lock collects no data. Nothing you do in it leaves your browser.</strong></p>
+
+      <h2>What is stored, and where</h2>
+      <p>
+        The extension keeps its settings in your browser's local extension storage (<code>chrome.storage.local</code>) on
+        your device: your list of blocked sites, the current session's start time and lengths, your last timer values,
+        your stop-early settings, your theme, and, if you set one, a salted hash of your password (never the password
+        itself). Removing the extension deletes all of it.
+      </p>
+
+      <h2>What is not done</h2>
+      <ul>
+        <li>No accounts, no analytics, no tracking, no ads.</li>
+        <li>No network requests: the extension contacts no server, ours or anyone else's.</li>
+        <li>Your browsing is not recorded or shared. When a session starts, open tabs are checked against your list only to move blocked ones to the block page.</li>
+        <li>Nothing is sold or transferred to third parties.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><code>declarativeNetRequest</code>: to block the sites you add, inside the browser.</li>
+        <li>
+          Access to a site you add (asked for that one site when you add it): to show the block page instead of the site,
+          and to move tabs already open on it to the block page when a session starts.
+        </li>
+        <li><code>storage</code>: to keep the settings listed above on your device.</li>
+        <li><code>alarms</code>: to switch between focus and break, and end the session, on time.</li>
+      </ul>
+
+      <h2>Changes and contact</h2>
+      <p>
+        If this policy changes, this page will say so and show the new date. Questions:
+        <a href="https://github.com/Lanskask/focus-lock/issues">open an issue</a>.
+      </p>
+    </main>
+    <footer><a href="./">Focus Lock</a> is free.</footer>
+  </body>
+</html>
